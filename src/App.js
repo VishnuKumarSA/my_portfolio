@@ -1,24 +1,14 @@
-import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
-import { useState } from "react";
+import { ThemeProvider } from "./context/ThemeContext";
+import Home from "./components/pages/Home";
 
 function App() {
-  const [theme, setTheme] = useState(false);
-
-  return (
-    <div className={theme ? "dark" : ""}>
-      <div className="min-h-screen bg-white text-black dark:bg-[#050B1A] dark:text-white transition">
-
-        <Navbar
-          theme={theme}
-          handleTheme={() => setTheme(!theme)}
-        />
-
-        <Hero theme={theme} />
-
+  return (   
+    <ThemeProvider>
+      <div className="min-h-screen bg-white text-black dark:bg-[#050B1A] dark:text-white
+        transition-colors duration-300">
+        <Home />
       </div>
-
-    </div>
+    </ThemeProvider>
   );
 }
 
