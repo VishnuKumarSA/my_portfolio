@@ -40,11 +40,7 @@ const Navbar = ({ theme, handleTheme }) => {
                             Experience
                         </a>
                     </li>
-                    <li>
-                        <a href="#contact" className="hover:text-blue-500 transition">
-                            Contact
-                        </a>
-                    </li>
+                    
                 </ul>
                 <a href="/vishnu_resume_new.pdf" download className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg text-sm font-medium transition"
                 > Download Resume  </a>
