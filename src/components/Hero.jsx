@@ -1,4 +1,3 @@
-
 const techBadges = [
     {
         icon: "/icons/laravel.png",
@@ -49,7 +48,7 @@ const Hero = () => {
                     <div className="order-2 lg:order-1 text-center lg:text-left">
                         <div className="inline-flex items-center gap-3 px-5 py-3 md:px-7 md:py-4
               rounded-2xl border border-blue-500/20 text-blue-500 dark:text-blue-400 mb-8 md:mb-10">
-                            PHP Laravel Developer
+                            Software Developer
                             <span className="text-xl md:text-2xl">{"</>"}</span>
                         </div>
 
@@ -62,7 +61,7 @@ const Hero = () => {
 
                         <p className="mt-6 md:mt-10 text-gray-500 dark:text-gray-400 text-lg md:text-2xl
               leading-relaxed max-w-xl mx-auto lg:mx-0">
-                            PHP Developer with experience building scalable applications,
+                            Software Developer with experience building scalable applications,
                             APIs and modern solutions.
                         </p>
 
