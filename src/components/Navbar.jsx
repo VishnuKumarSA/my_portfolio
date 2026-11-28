@@ -51,7 +51,7 @@ const Navbar = () => {
                     </span>
                 </a>
 
-                {/* Desktop links - mobile la hide aagum */}
+                {/* Desktop links */}
                 <ul className="hidden md:flex items-center gap-8 text-sm font-medium">
                     {navLinks.map((link) => (
                         <li key={link.label}>
@@ -89,7 +89,7 @@ const Navbar = () => {
                         {theme ? "☀️" : "🌙"}
                     </button>
 
-                    {/* Hamburger - mobile la mattum show aagum */}
+                    {/* Hamburger - mobile only */}
                     <button
                         onClick={() => setMenuOpen((prev) => !prev)}
                         aria-label="Toggle menu"
@@ -111,7 +111,7 @@ const Navbar = () => {
                 </div>
             </nav>
 
-            {/* Mobile menu - menuOpen state based ah show/hide aagum */}
+            {/* Mobile menu */}
             <div
                 className={`md:hidden overflow-hidden transition-all duration-300 ${menuOpen ? "max-h-96" : "max-h-0"
                     }`}

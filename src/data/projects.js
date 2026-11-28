@@ -1,18 +1,21 @@
 const projects = [
   {
-    title: "Greenbows eCommerce Platform",
-    desc: "Managed and extended an eCommerce platform handling orders, payments and product features. Also delivered 5+ client websites across travel and eCommerce, plus REST APIs for a mobile app team.",
-    tech: ["PHP", "CodeIgniter", "REST API", "MySQL"],
-  },
-  {
-    title: "Multi Store POS & Inventory System",
-    desc: "SaaS POS and inventory system with multi-store management, billing, stock, orders, payments and performance optimization.",
+    title: "DiveShop360",
+    category: "SaaS POS & Inventory",
+    desc: "Multi-store POS and inventory platform covering billing, stock, orders and payments. Improved query speed by 30%+ with indexing and Redis caching, and moved bulk product imports to RabbitMQ background jobs.",
     tech: ["CakePHP", "MySQL", "Redis", "RabbitMQ"],
   },
   {
-    title: "Marketplace Integration",
-    desc: "Integrated multiple marketplaces (Amazon, Walmart, Etsy, Poshmark) with WooCommerce and Razorpay payment integration.",
-    tech: ["Laravel", "REST API", "Razorpay"],
+    title: "Marketplace Integration & Payments",
+    category: "eCommerce",
+    desc: "Core PHP admin panel syncing products, categories and orders across Amazon, Walmart, Etsy and Poshmark, with end-to-end Razorpay payments, webhooks and WooCommerce customization.",
+    tech: ["PHP", "Laravel", "Razorpay", "WooCommerce"],
+  },
+  {
+    title: "NokomisShoutBox",
+    category: "Civic Engagement",
+    desc: "Platform designed and built from scratch that connects citizens with City Councillors and the Mayor to share suggestions and raise concerns.",
+    tech: ["Laravel", "MySQL", "REST API"],
   },
 ];
 

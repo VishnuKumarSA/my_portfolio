@@ -1,23 +1,31 @@
-
 const experience = [
-    {
-        duration: "Mar 2024 - Dec 2025",
-        role: "PHP Developer",
-        company: "Kliotech LLP, Chennai",
-        desc: "Working on DiveShop360 (POS & Inventory System). Performance optimization, Redis caching, RabbitMQ, migrations and more.",
-    },
-    {
-        duration: "May 2022 - Feb 2024",
-        role: "Software Engineer",
-        company: "Hatsm Software LLP, Madurai",
-        desc: "Built REST APIs, Razorpay integration, marketplace sync, WooCommerce customization and civic platform using CodeIgniter.",
-    },
-    {
-        duration: "Aug 2020 - May 2022",
-        role: "PHP Developer",
-        company: "Shriyaditha Graphics Universe, Madurai",
-        desc: "Managed client websites, built REST APIs for mobile apps and developed eCommerce platforms.",
-    },
+  {
+    duration: "Mar 2024 – Dec 2025",
+    role: "Programmer",
+    company: "Kliotech LLP",
+    location: "Chennai",
+    desc: "DiveShop360 — Multi-Store SaaS POS and Inventory Platform.",
+    highlights: [
+      "Improved query speed by 30%+ through JOIN restructuring and indexing; cut page load times with Redis caching and eager loading.",
+      "Developed and maintained billing, stock, orders and payment modules in a multi-store setup.",
+      "Built REST APIs for the purchase order module of a POS system for Charter & Travels.",
+      "Offloaded bulk product imports to RabbitMQ background jobs and supported a Core PHP migration with data validation.",
+      "Shipped POS features and resolved live production issues within weekly Agile sprints.",
+    ],
+  },
+  {
+    duration: "May 2022 – Feb 2024",
+    role: "Software Developer",
+    company: "Hatsm Software LLP",
+    location: "Madurai",
+    desc: "REST APIs, payment and marketplace integrations for eCommerce clients.",
+    highlights: [
+      "Built REST APIs in Laravel and CodeIgniter with Eloquent ORM, covering authentication and eCommerce features across 5+ modules.",
+      "Implemented Razorpay payment integration end to end — API setup, payment flow, webhooks and error handling.",
+      "Extended a Core PHP admin panel for product, category and order sync across Amazon, Walmart, Etsy and Poshmark; customized WooCommerce sites.",
+      "Designed and built NokomisShoutBox from scratch in Laravel — a civic engagement platform.",
+    ],
+  },
 ];
 
 export default experience;

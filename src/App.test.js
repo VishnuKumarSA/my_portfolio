@@ -1,8 +1,13 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import App from "./App";
 
-test('renders learn react link', () => {
+test("renders the hero heading", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/vishnu kumar/i);
+});
+
+test("renders the work experience section", () => {
+  render(<App />);
+  expect(screen.getByRole("heading", { name: /work experience/i })).toBeInTheDocument();
+  expect(screen.getByText("Kliotech LLP", { exact: false })).toBeInTheDocument();
 });

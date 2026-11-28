@@ -21,13 +21,12 @@ const techBadges = [
     },
 ];
 
-
 function TechBadge({ icon, label, position }) {
     return (
         <div className={`absolute ${position} hidden sm:block`}>
             <div className="w-20 h-20 md:w-28 md:h-28 rounded-2xl md:rounded-3xl bg-[#0F172A]/80
         backdrop-blur-xl border border-white/10 flex flex-col justify-center items-center gap-1">
-                <img src={icon} alt={label || "tech"} className="w-8 md:w-10" />
+                <img src={icon} alt={label || ""} className="w-8 md:w-10" />
                 {label && <span className="text-xs md:text-sm text-white">{label}</span>}
             </div>
         </div>
@@ -61,8 +60,8 @@ const Hero = () => {
 
                         <p className="mt-6 md:mt-10 text-gray-500 dark:text-gray-400 text-lg md:text-2xl
               leading-relaxed max-w-xl mx-auto lg:mx-0">
-                            Software Developer with experience building scalable applications,
-                            APIs and modern solutions.
+                            Building web applications, REST APIs, SaaS POS systems and
+                            eCommerce platforms with PHP, Laravel and MySQL.
                         </p>
 
                         {/* Buttons */}
@@ -143,14 +142,8 @@ const Hero = () => {
                                 className="w-full object-contain rounded-[24px] md:rounded-[30px]"
                             />
 
-                            {/* Tech badges - props vechi map pannurom, ore code 4 maari render aagum */}
                             {techBadges.map((badge) => (
-                                <TechBadge
-                                    key={badge.label || badge.icon}
-                                    icon={badge.icon}
-                                    label={badge.label}
-                                    position={badge.position}
-                                />
+                                <TechBadge key={badge.icon} {...badge} />
                             ))}
                         </div>
                     </div>

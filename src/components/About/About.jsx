@@ -1,10 +1,9 @@
 const stats = [
-    { icon: "💼", value: "5+", label: "Years Experience" },
-    { icon: "</>", value: "10+", label: "Projects Delivered" },
-    { icon: "🌐", value: "Multiple", label: "Domain Experience" },
-    { icon: "📈", value: "Performance", label: "Optimization" },
+    { icon: "💼", value: "3.5+", label: "Years Experience" },
+    { icon: "📈", value: "30%+", label: "Faster Queries" },
+    { icon: "🛒", value: "4", label: "Marketplace Integrations" },
+    { icon: "</>", value: "5+", label: "API Modules Built" },
 ];
-
 
 function StatCard({ icon, value, label }) {
     return (
@@ -43,12 +42,15 @@ export default function About() {
                             <div className="w-16 h-1 bg-blue-600 rounded mt-2 mb-6 mx-auto sm:mx-0" />
 
                             <p className="text-gray-600 dark:text-gray-400 leading-8">
-                                I build scalable, high-performance web applications and APIs
-                                that solve real-world business problems.
+                                Software Developer with 3.5+ years of experience building web
+                                applications, REST APIs, SaaS POS systems and eCommerce platforms
+                                using PHP, Laravel, CakePHP, CodeIgniter and MySQL.
                             </p>
                             <p className="text-gray-600 dark:text-gray-400 leading-8 mt-3">
-                                Experienced in POS systems, marketplace integrations, payment
-                                gateways and performance optimization for high-traffic applications.
+                                Strong in API design, Razorpay and marketplace integrations, and
+                                performance tuning with Redis caching, query indexing and RabbitMQ
+                                queues. I work in Agile teams and use AI assistants like Claude and
+                                GitHub Copilot for debugging, refactoring and code review.
                             </p>
 
                             <a
@@ -57,20 +59,15 @@ export default function About() {
                   rounded-xl text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-950
                   transition-colors"
                             >
-                                More About Me →
+                                Get In Touch →
                             </a>
                         </div>
                     </div>
 
-                    {/* RIGHT - stat cards grid, mapped using props */}
+                    {/* RIGHT - highlight stats */}
                     <div className="grid grid-cols-2 gap-5 md:gap-6">
                         {stats.map((stat) => (
-                            <StatCard
-                                key={stat.label}
-                                icon={stat.icon}
-                                value={stat.value}
-                                label={stat.label}
-                            />
+                            <StatCard key={stat.label} {...stat} />
                         ))}
                     </div>
 

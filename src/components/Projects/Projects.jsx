@@ -1,20 +1,23 @@
 import projects from "../../data/projects";
 
-
-function ProjectCard({ title, desc, tech }) {
+function ProjectCard({ title, category, desc, tech }) {
     return (
-        <div className="bg-white dark:bg-[#111827] rounded-3xl overflow-hidden shadow-sm
-      hover:-translate-y-1 transition-transform">
-            <div className="h-[180px] md:h-[220px] bg-gray-100 dark:bg-[#0B1220]" />
+        <article className="bg-white dark:bg-[#111827] rounded-3xl overflow-hidden shadow-sm
+      hover:-translate-y-1 transition-transform flex flex-col">
+            <div className="h-[140px] md:h-[160px] bg-gradient-to-br from-blue-600 to-indigo-800
+        flex items-end p-6">
+                <span className="text-xs md:text-sm font-medium uppercase tracking-wider text-blue-100">
+                    {category}
+                </span>
+            </div>
 
-            <div className="p-6">
+            <div className="p-6 flex flex-col flex-1">
                 <h3 className="font-bold text-lg md:text-xl">{title}</h3>
-                <p className="mt-3 text-gray-500 dark:text-gray-400 text-sm leading-6">
+                <p className="mt-3 text-gray-500 dark:text-gray-400 text-sm leading-6 flex-1">
                     {desc}
                 </p>
 
                 <div className="flex flex-wrap gap-2 mt-5">
-                    {/* tech ஒரு array - map panni ovvoru tag ah render pannurom */}
                     {tech.map((t) => (
                         <span
                             key={t}
@@ -25,16 +28,8 @@ function ProjectCard({ title, desc, tech }) {
                         </span>
                     ))}
                 </div>
-
-                <button
-                    type="button"
-                    className="inline-flex items-center mt-5 text-blue-600 dark:text-blue-400
-            hover:gap-2 transition-all"
-                >
-                    →
-                </button>
             </div>
-        </div>
+        </article>
     );
 }
 
@@ -51,14 +46,8 @@ export default function Projects() {
                 <div className="w-16 h-1 bg-blue-600 rounded mx-auto mt-4 mb-12 md:mb-14" />
 
                 <div className="grid md:grid-cols-3 gap-6 md:gap-8">
-                    {/* projects array map panni, ovvoru item ku props pass pannurom */}
-                    {projects.map((item) => (
-                        <ProjectCard
-                            key={item.title}
-                            title={item.title}
-                            desc={item.desc}
-                            tech={item.tech}
-                        />
+                    {projects.map((project) => (
+                        <ProjectCard key={project.title} {...project} />
                     ))}
                 </div>
             </div>

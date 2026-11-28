@@ -1,18 +1,28 @@
 import experience from "../../data/experience";
 
-function TimelineItem({ duration, role, company, desc }) {
+function TimelineItem({ duration, role, company, location, desc, highlights }) {
     return (
-        <div className="flex-1 text-center md:text-left">
+        <div>
             <p className="text-blue-600 dark:text-blue-400 font-medium text-sm">
                 {duration}
             </p>
             <h3 className="text-lg md:text-xl font-bold mt-2">{role}</h3>
             <p className="text-blue-500 dark:text-blue-400 text-sm font-medium mt-1">
-                {company}
+                {company} · {location}
             </p>
-            <p className="text-gray-500 dark:text-gray-400 text-sm mt-3 leading-6">
-                {desc}
-            </p>
+            <p className="text-gray-700 dark:text-gray-300 text-sm italic mt-3">{desc}</p>
+
+            <ul className="mt-4 space-y-2 text-left">
+                {highlights.map((point) => (
+                    <li
+                        key={point}
+                        className="flex gap-2 text-gray-500 dark:text-gray-400 text-sm leading-6"
+                    >
+                        <span className="text-blue-600 mt-0.5" aria-hidden="true">▹</span>
+                        <span>{point}</span>
+                    </li>
+                ))}
+            </ul>
         </div>
     );
 }
@@ -29,21 +39,16 @@ export default function Experience() {
                 </h2>
                 <div className="w-16 h-1 bg-blue-600 rounded mx-auto mt-4 mb-12 md:mb-16" />
 
-                {/* Desktop la horizontal timeline line, mobile la stacked */}
+                {/* Horizontal timeline on desktop, stacked on mobile */}
                 <div className="relative">
                     <div className="hidden md:block absolute top-2 left-0 right-0 h-[2px] bg-blue-200 dark:bg-blue-900" />
 
-                    <div className="flex flex-col md:flex-row gap-10 md:gap-8 relative">
+                    <div className="flex flex-col md:flex-row gap-12 md:gap-10 relative">
                         {experience.map((job) => (
-                            <div key={job.company} className="relative">
+                            <div key={job.company} className="relative md:flex-1">
                                 <span className="hidden md:flex w-4 h-4 rounded-full bg-blue-600
                   border-4 border-white dark:border-[#050B1A] mb-6" />
-                                <TimelineItem
-                                    duration={job.duration}
-                                    role={job.role}
-                                    company={job.company}
-                                    desc={job.desc}
-                                />
+                                <TimelineItem {...job} />
                             </div>
                         ))}
                     </div>
