@@ -6,10 +6,10 @@ const projects = [
     tech: ["CakePHP", "MySQL", "Redis", "RabbitMQ"],
   },
   {
-    title: "Marketplace Integration & Payments",
-    category: "eCommerce",
-    desc: "Core PHP admin panel syncing products, categories and orders across Amazon, Walmart, Etsy and Poshmark, with end-to-end Razorpay payments, webhooks and WooCommerce customization.",
-    tech: ["PHP", "Laravel", "Razorpay", "WooCommerce"],
+    title: "NokomisFunShop",
+    category: "Multi-Channel eCommerce",
+    desc: "Centralized admin platform built in Laravel, with Core PHP modules, that manages a WooCommerce (WordPress) store alongside 4 marketplaces — Amazon, Walmart, Etsy and Poshmark. Handled all 4 marketplace API integrations to sync products, categories, stock and orders from a single dashboard.",
+    tech: ["Laravel", "PHP", "REST API", "WooCommerce", "MySQL"],
   },
   {
     title: "NokomisShoutBox",

@@ -22,7 +22,7 @@ const experience = [
     highlights: [
       "Built REST APIs in Laravel and CodeIgniter with Eloquent ORM, covering authentication and eCommerce features across 5+ modules.",
       "Implemented Razorpay payment integration end to end — API setup, payment flow, webhooks and error handling.",
-      "Extended a Core PHP admin panel for product, category and order sync across Amazon, Walmart, Etsy and Poshmark; customized WooCommerce sites.",
+      "Built the NokomisFunShop admin in Laravel and Core PHP, integrating 4 marketplace APIs (Amazon, Walmart, Etsy, Poshmark) and WooCommerce to sync products, categories, stock and orders.",
       "Designed and built NokomisShoutBox from scratch in Laravel — a civic engagement platform.",
     ],
   },
