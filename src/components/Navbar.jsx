@@ -71,7 +71,7 @@ const Navbar = () => {
                 {/* Right side - Resume button + Theme toggle + Hamburger */}
                 <div className="flex items-center gap-3 md:gap-4">
                     <a
-                        href="/vishnu_resume_new.pdf"
+                        href="/Vishnukumar_Resume.pdf"
                         download
                         className="hidden sm:inline-block bg-blue-600 hover:bg-blue-700 text-white
               px-4 md:px-5 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -131,7 +131,7 @@ const Navbar = () => {
                     ))}
                     <li className="pt-4">
                         <a
-                            href="/vishnu_resume_new.pdf"
+                            href="/Vishnukumar_Resume.pdf"
                             download
                             className="block text-center bg-blue-600 hover:bg-blue-700 text-white
                 px-5 py-3 rounded-lg text-sm font-medium transition-colors"

@@ -52,7 +52,7 @@ export default function Footer() {
                         ))}
 
                         <a
-                            href="/vishnu_resume_new.pdf"
+                            href="/Vishnukumar_Resume.pdf"
                             download
                             className="sm:col-span-2 text-center bg-blue-600 hover:bg-blue-700
                 px-6 py-3 rounded-xl font-medium transition-colors"
