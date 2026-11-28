@@ -1,21 +1,23 @@
+import { publicUrl } from "../utils/publicUrl";
+
 const techBadges = [
     {
-        icon: "/icons/laravel.png",
+        icon: publicUrl("icons/laravel.png"),
         label: "Laravel",
         position: "top-6 left-0 md:top-10 md:-left-14",
     },
     {
-        icon: "/icons/php.png",
+        icon: publicUrl("icons/php.png"),
         label: null,
         position: "top-10 right-0 md:top-16 md:right-0",
     },
     {
-        icon: "/icons/redis.png",
+        icon: publicUrl("icons/redis.png"),
         label: "Redis",
         position: "bottom-32 left-0 md:bottom-44 md:-left-10",
     },
     {
-        icon: "/icons/mysql.png",
+        icon: publicUrl("icons/mysql.png"),
         label: null,
         position: "bottom-20 right-0 md:bottom-28 md:right-4",
     },
@@ -96,7 +98,7 @@ const Hero = () => {
                   hover:bg-blue-600 border border-white/10 flex justify-center
                   items-center transition-colors"
                             >
-                                <img src="/icons/github.svg" alt="" className="w-6 md:w-8 invert" />
+                                <img src={publicUrl("icons/github.svg")} alt="" className="w-6 md:w-8 invert" />
                             </a>
 
                             <a
@@ -108,7 +110,7 @@ const Hero = () => {
                   hover:bg-blue-600 border border-white/10 flex justify-center
                   items-center transition-colors"
                             >
-                                <img src="/icons/linkedin.svg" alt="" className="w-6 md:w-8 invert" />
+                                <img src={publicUrl("icons/linkedin.svg")} alt="" className="w-6 md:w-8 invert" />
                             </a>
 
                             <a
@@ -137,7 +139,7 @@ const Hero = () => {
 
                         <div className="relative z-10 w-full max-w-[400px] md:max-w-[520px]">
                             <img
-                                src="/vishnu_hero_new.png"
+                                src={publicUrl("vishnu_hero_new.png")}
                                 alt="Vishnu Kumar"
                                 className="w-full object-contain rounded-[24px] md:rounded-[30px]"
                             />

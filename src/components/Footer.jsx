@@ -1,3 +1,5 @@
+import { RESUME_URL } from "../utils/publicUrl";
+
 const contactInfo = [
     { icon: "📧", label: "Email", value: "savishnukumar@gmail.com", href: "mailto:savishnukumar@gmail.com" },
     { icon: "📞", label: "Phone", value: "+91 70921 34220", href: "tel:+917092134220" },
@@ -52,7 +54,7 @@ export default function Footer() {
                         ))}
 
                         <a
-                            href="/Vishnukumar_Resume.pdf"
+                            href={RESUME_URL}
                             download
                             className="sm:col-span-2 text-center bg-blue-600 hover:bg-blue-700
                 px-6 py-3 rounded-xl font-medium transition-colors"

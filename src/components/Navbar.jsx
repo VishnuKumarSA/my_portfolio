@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useTheme } from "../context/ThemeContext";
+import { RESUME_URL } from "../utils/publicUrl";
 
 const navLinks = [
     { label: "Home", href: "#home" },
@@ -71,7 +72,7 @@ const Navbar = () => {
                 {/* Right side - Resume button + Theme toggle + Hamburger */}
                 <div className="flex items-center gap-3 md:gap-4">
                     <a
-                        href="/Vishnukumar_Resume.pdf"
+                        href={RESUME_URL}
                         download
                         className="hidden sm:inline-block bg-blue-600 hover:bg-blue-700 text-white
               px-4 md:px-5 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -131,7 +132,7 @@ const Navbar = () => {
                     ))}
                     <li className="pt-4">
                         <a
-                            href="/Vishnukumar_Resume.pdf"
+                            href={RESUME_URL}
                             download
                             className="block text-center bg-blue-600 hover:bg-blue-700 text-white
                 px-5 py-3 rounded-lg text-sm font-medium transition-colors"

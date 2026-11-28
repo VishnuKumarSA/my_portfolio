@@ -1,3 +1,5 @@
+import { publicUrl } from "../../utils/publicUrl";
+
 const stats = [
     { icon: "💼", value: "3.5+", label: "Years Experience" },
     { icon: "📈", value: "30%+", label: "Faster Queries" },
@@ -31,7 +33,7 @@ export default function About() {
                     {/* LEFT - photo + intro */}
                     <div className="flex flex-col sm:flex-row gap-6 md:gap-8">
                         <img
-                            src="/profile.png"
+                            src={publicUrl("profile.png")}
                             alt="Vishnu Kumar"
                             className="w-[160px] h-[160px] md:w-[220px] md:h-[220px] rounded-3xl
                 object-cover mx-auto sm:mx-0"
